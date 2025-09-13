@@ -1,0 +1,441 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: 'poppins',sans-serif;
+    box-sizing: border-box;
+}
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns on big screen */
+  gap: 20px;
+  padding: 10px;
+}
+@media (max-width: 1024px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
+a{
+    text-decoration: none;
+    color: gray;
+}
+img{
+    cursor: pointer;
+}
+.flix-div{
+    justify-content: space-between; /* to push apart*/
+    display: flex;
+    align-items: center;
+}
+nav{
+    padding:-220px 2%; /*2% is for width */
+    box-shadow: 0 0 10px black ;
+    color:white;
+    position: sticky;/* dont allow to move*/
+    z-index: 10px;
+}
+.nav-right img{
+    margin-right: 10px;
+    width: 20px;  
+}
+.nav-right .user-icon{
+    width:24px ;
+    border-radius: 100px;
+}
+.nav-left .menu-icon{
+    width:18px;
+    margin-right: 25px;
+    padding: 10px px;
+}
+.menu-icon:hover{
+    background-color: rgb(247, 246, 246);
+}
+.nav-left .logo{
+    width:80px;
+    margin-left: 38px;
+    top:13px;
+    position: absolute;
+}
+.nav-left img{
+    width:35px ;
+    top:16px;
+    position: absolute;
+    margin-left: 10px;
+}
+.nav-middle .mic-iocn{
+    width: 10px;
+}
+.nav-middle .search-box{
+    border: 1px solid rgb(216, 214, 214) ;
+    margin-right: 15px;
+    padding: 3px 10px;
+    border-radius: 250px;
+}
+.nav-middle .search-box input{
+    width: 140px;
+    border: 0;
+    outline: 0;
+    height: 12px;
+    background: transparent;
+}
+.nav-middle .mic-icon{
+    width: 13px ;
+
+}
+.nav-middle .search-box img{
+    width: 12px
+}
+/* --------------------sidebar------------- */
+.material-icons{
+    background-color: white;
+    margin-bottom: 10px;
+    padding:10px 10px; 
+    position: static;
+    cursor: pointer;
+    color: black;
+    padding: 17px 17px;
+    border-radius: 10px;
+}
+.material-icons:active{
+    background-color:rgb(23, 21, 21);
+    color: aliceblue;
+}
+.material-icons:hover{
+    background-color: rgb(247, 246, 246);
+}
+/* --------------------------main-----01------------------------ */
+.image{
+   padding: 10px 10px;
+   width: 350px;
+   height: 200px;
+   margin-top: -5px;
+   border-radius: 20px;
+}
+.title{
+        color: black;
+        font-family: Arial;
+        font-size: 9px;
+        font-weight: bold;
+        width: 300px;
+        line-height: 24px;
+        position: absolute;
+        cursor: pointer;
+        left:55px;
+        top: 185px;
+    }
+    .title:hover{
+    color:rgb(48, 48, 48);
+   }
+.i-con{
+            width: 310px;
+            position:relative;
+            top:-10px;
+            margin-left: 10px;
+            height:170px;
+            border-radius: 200px;
+            width: 30px;
+            height: 30px;
+    }
+.views{
+    font-family: arial;
+        font-size: 9px;
+        color:rgb(98, 97, 97) ;
+        margin-top: 45px;
+        position: absolute;
+        top:166px;
+        left: 57px;
+}
+.✔{
+    font-family: arial;
+     font-size: 10px;
+     color :rgb(65, 64, 64);
+     position:relative; 
+     top:1px;
+     display:inline-block;
+     left:14px;
+     cursor: pointer;
+   }
+   .✔:hover{
+    color: black;
+   }
+   /* -----------------------------------main---2------------------------- */
+    .title2{
+        display:inline-block;
+        font-family: Arial;
+        font-size: 9px;
+        font-weight: bold;
+        width: 300px;
+        top: 195px;
+        position: absolute;
+        color: black;
+        line-height: 8px;
+        left: 410px;
+        cursor: pointer;
+        }
+        .title2:hover{
+    color:rgb(48, 48, 48);
+   }
+        .image2{
+            border-radius: 100px;
+            width: 30px;
+            position:relative;
+            height: 30px;
+            top:-10px;
+            left: 12px;
+        }
+        .views2{
+        font-family: arial;
+        font-size: 8px;
+        color:rgb(98, 97, 97) ;
+        position: absolute;
+        top:216px;
+        left: 410px;
+   }
+   .✔2{
+        font-family: arial;
+        font-size: 10px;
+        color :rgb(96,96,96);
+        position: relative;; 
+        left: 15px;
+        cursor: pointer;
+        display:inline-block;
+        top:5px;
+   }
+   .✔2:hover{
+    color: black;
+   }
+   /* ---------------------------------main---3------------------------ */
+.title3{
+        display:inline-block;
+        font-family: Arial;
+        font-size: 9px;
+        font-weight: bold;
+        width: 300px;
+        top:195px;
+        position: absolute;
+        color: black;
+        line-height: 10px;
+        left: 770px;
+        cursor: pointer;
+        }
+        .title3:hover{
+    color:rgb(48, 48, 48);
+   }
+        .image3{
+            border-radius: 100px;
+            width: 30px;
+            position:relative;
+            height: 30px;
+            top:-10px;
+            left: 12px;
+        }
+        .views3{
+        font-family: arial;
+        font-size: 8px;
+        color:rgb(98, 97, 97) ;
+        position: absolute;
+        top:210px;
+        left: 770px;
+   }
+   .✔3{
+        font-family: arial;
+        font-size: 10px;
+        color :rgb(96,96,96);
+        position: relative;; 
+        left: 16px;
+        cursor: pointer;
+        display:inline-block;
+        top:2px;
+   }
+   .✔3:hover{
+    color: black;
+   }
+   /* -------------------------main--4---------------------- */
+.title4{
+        display:inline-block;
+        font-family: Arial;
+        font-size: 9px;
+        font-weight: bold;
+        width: 300px;
+        top:465px;
+        position: absolute;
+        color: black;
+        left:55px;
+        cursor: pointer;
+        }
+        .title4:hover{
+    color:rgb(48, 48, 48);
+   }
+            .image4{
+                border-radius: 100px;
+                width: 30px;
+                position:relative;
+                height: 30px;
+                top:-10px;
+                left: 12px;
+            }
+        .views4{
+        font-family: arial;
+        font-size: 8px;
+        color:rgb(98, 97, 97) ;
+        position: absolute;
+        top:482px;
+        left: 55px;
+   }
+   .✔4{
+        font-family: arial;
+        font-size: 10px;
+        color :rgb(96,96,96);
+        position: relative;; 
+        left: 19px;
+        cursor: pointer;
+        display:inline-block;
+        top:2px;
+   }
+   .✔4:hover{
+    color: black;
+   }
+  /* -------------------------main--5---------------------- */
+.title5{
+        display:inline-block;
+        font-family: Arial;
+        font-size: 9px;
+        font-weight: bold;
+        width: 250px;
+        top: 460px;
+        position: absolute;
+        color: black;
+        line-height: 10px;
+        left: 769px;
+        cursor: pointer;
+        }
+        .title2:hover{
+    color:rgb(48, 48, 48);
+   }
+        .image5{
+            border-radius: 100px;
+            width: 30px;
+            position:relative;
+            height: 30px;
+            top:-10px;
+            left: 12px;
+        }
+        .views5{
+        font-family: arial;
+        font-size: 8px;
+        color:rgb(98, 97, 97) ;
+        position: absolute;
+        top: 480px; 
+        left: 769px;
+   }
+   .✔5{
+        font-family: arial;
+        font-size: 10px;
+        color :rgb(96,96,96);
+        position: relative;; 
+        left: 15px;
+        cursor: pointer;
+        display:inline-block;
+        top:-1px;
+   }
+   .✔5:hover{
+    color: black;
+   }
+/* -------------------------main--6---------------------- */
+.title6{
+        display:inline-block;
+        font-family: Arial;
+        font-size: 9px;
+        font-weight: bold;
+        width: 250px;
+        top: 460px;
+        position: absolute;
+        color: black;
+        line-height: 10px;
+        left: 410px;
+        cursor: pointer;
+        }
+        .title2:hover{
+    color:rgb(48, 48, 48);
+   }
+        .image6{
+            border-radius: 100px;
+            width: 30px;
+            position:relative;
+            height: 30px;
+            top:-10px;
+            left: 12px;
+        }
+        .views6{
+        font-family: arial;
+        font-size: 8px;
+        color:rgb(98, 97, 97) ;
+        position: absolute;
+        top: 480px; 
+        left: 410px;
+   }
+   .✔6{
+        font-family: arial;
+        font-size: 9px;
+        color :rgb(96,96,96);
+        position: relative;; 
+        left: 15px;
+        cursor: pointer;
+        display:inline-block;
+        top:-1px;
+   }
+   .✔6:hover{
+    color: black;
+   }
+/* -------------------------main---7------------------------------ */
+.title7{
+        color: black;
+        font-family: Arial;
+        font-size: 9px;
+        font-weight: bold;
+        width: 300px;
+        line-height: 10px;
+        position: absolute;
+        cursor: pointer;
+        left:45px;
+        top: 710px;
+    }
+    .title7:hover{
+    color:rgb(48, 48, 48);
+   }
+.image7{
+            width: 310px;
+            position:relative;
+            top:-10px;
+            margin-left: 10px;
+            height:170px;
+            border-radius: 200px;
+            width: 30px;
+            height: 30px;
+    }
+.views7{
+    font-family: arial;
+        font-size: 9px;
+        color:rgb(98, 97, 97) ;
+        margin-top: 45px;
+        position: absolute;
+        top:686px;
+        left: 44px;
+}
+.✔7{
+    font-family: arial;
+     font-size: 10px;
+     color :rgb(65, 64, 64);
+     position:relative; 
+     top:1px;
+     display:inline-block;
+     cursor: pointer;
+   }
+   .✔7:hover{
+    color: black;
+   }
